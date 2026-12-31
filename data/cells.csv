@@ -1,0 +1,11 @@
+cell,manufacturer,format,chemistry,gravimetric_wh_kg,volumetric_wh_l,capacity_ah,dcir_mohm,max_discharge_a,weight_g,max_voltage_v,nominal_voltage_v,energy_wh,price_cad
+Molicel P50B,Molicel,21700,Li-Ion NCA,260,714,5,12.8,60,71,4.2,3.6,18,15.99
+Molicel P45B,Molicel,21700,Li-Ion NMC,242,643,4.5,13.8,45,70,4.2,3.6,16.2,16
+Samsung INR21700-50S,Samsung,21700,Li-Ion NMC,250,719,5,13,45,72,4.2,3.6,18,8.63
+Samsung INR21700-40T,Samsung,21700,Li-Ion NMC,205.7,579.2,4,12,45,70,4.2,3.6,14.4,
+Ampace JP40,Ampace,21700,Li-Ion NMC,214.5,595.3,4,4,60,70,4.2,3.7,14.8,7.91
+EVE INR21700/50PL,EVE,21700,Li-Ion NMC,250,730,5,5,50,72,4.2,3.6,18,10.07
+Reliance INR21700-RS50,Reliance,21700,Li-Ion NMC,268,738,5,4,70,72,4.2,3.6,18,10.07
+Molicel P60C,Molicel,21700,Li-Ion (Ni-based),288,871,6,12.8,100,75,4.2,3.6,21.6,
+Ampace JP50P1,Ampace,21700,Li-Ion NMC,250,714,5,6.5,40,72,4.2,3.6,18,10.07
+EVE INR21700/40PL,EVE,21700,Li-Ion NMC,218,584,4,5.6,70,67,4.2,3.6,14.4,7.56
